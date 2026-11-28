@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation, or RAG, is a technique that lets a language model answer questions using your own documents instead of only its training data. First the document is split into small chunks. Each chunk is converted into a vector that captures its meaning. When a user asks a question, the system searches for the chunks most similar to the question. Those chunks are then given to the language model as context, so the answer is grounded in the document and can cite its source.
+
+FastAPI is a Python web framework for building APIs quickly. You define routes with simple decorators, and FastAPI handles request validation and returns JSON responses automatically. A single API built with FastAPI can power a web app, a mobile app, and AI tools at the same time.
+
+Object detection with YOLO locates objects in an image and draws bounding boxes around them in real time. Combined with OpenCV for handling video frames, it is used for face recognition, traffic monitoring, and industrial inspection.
